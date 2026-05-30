@@ -1,0 +1,108 @@
+export const books = [
+  {
+    id: 1,
+    title: "The Midnight Library",
+    author: "Matt Haig",
+    genre: "Fiction",
+    rating: 4.5,
+    pages: 304,
+    year: 2020,
+    cover: "https://covers.openlibrary.org/b/id/10527843-L.jpg",
+    description:
+      "Between life and death there is a library, and within that library, the shelves go on forever. Every book provides a chance to try another life you could have lived.",
+    available: true,
+  },
+  {
+    id: 2,
+    title: "Atomic Habits",
+    author: "James Clear",
+    genre: "Self-Help",
+    rating: 4.8,
+    pages: 320,
+    year: 2018,
+    cover: "https://covers.openlibrary.org/b/id/10898661-L.jpg",
+    description:
+      "An Easy & Proven Way to Build Good Habits & Break Bad Ones. Tiny changes, remarkable results.",
+    available: true,
+  },
+  {
+    id: 3,
+    title: "Dune",
+    author: "Frank Herbert",
+    genre: "Sci-Fi",
+    rating: 4.7,
+    pages: 688,
+    year: 1965,
+    cover: "https://covers.openlibrary.org/b/id/8231992-L.jpg",
+    description:
+      "Set on the desert planet Arrakis, Dune is the story of the boy Paul Atreides, who would become the mysterious man known as Muad'Dib.",
+    available: false,
+  },
+  {
+    id: 4,
+    title: "1984",
+    author: "George Orwell",
+    genre: "Dystopia",
+    rating: 4.6,
+    pages: 328,
+    year: 1949,
+    cover: "https://covers.openlibrary.org/b/id/8575708-L.jpg",
+    description:
+      "A totalitarian society where Big Brother watches everyone. Winston Smith's search for truth and love leads him into the forbidden.",
+    available: true,
+  },
+  {
+    id: 5,
+    title: "The Alchemist",
+    author: "Paulo Coelho",
+    genre: "Fiction",
+    rating: 4.3,
+    pages: 208,
+    year: 1988,
+    cover: "https://covers.openlibrary.org/b/id/8331435-L.jpg",
+    description:
+      "A young Andalusian shepherd's journey to find worldly treasure leads him to a discovery far more important.",
+    available: true,
+  },
+  {
+    id: 6,
+    title: "Sapiens",
+    author: "Yuval Noah Harari",
+    genre: "History",
+    rating: 4.4,
+    pages: 443,
+    year: 2011,
+    cover: "https://covers.openlibrary.org/b/id/10527311-L.jpg",
+    description:
+      "A brief history of humankind, from the Stone Age to the twenty-first century.",
+    available: true,
+  },
+  {
+    id: 7,
+    title: "The Great Gatsby",
+    author: "F. Scott Fitzgerald",
+    genre: "Classic",
+    rating: 4.1,
+    pages: 180,
+    year: 1925,
+    cover: "https://covers.openlibrary.org/b/id/8432472-L.jpg",
+    description:
+      "The mysterious Jay Gatsby and his obsessive love for the beautiful Daisy Buchanan, set against the Roaring Twenties.",
+    available: false,
+  },
+  {
+    id: 8,
+    title: "Think and Grow Rich",
+    author: "Napoleon Hill",
+    genre: "Self-Help",
+    rating: 4.2,
+    pages: 233,
+    year: 1937,
+    cover: "https://covers.openlibrary.org/b/id/8741918-L.jpg",
+    description:
+      "The classic guide to financial success and personal achievement, based on studying 500 successful people.",
+    available: true,
+  },
+];
+
+export const genres = ["All", "Fiction", "Self-Help", "Sci-Fi", "Dystopia", "History", "Classic"];
